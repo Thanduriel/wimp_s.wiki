@@ -8,13 +8,13 @@ possible modifications:
 * only interacts with enemies/ self
 
 ## light-speed engine 
-Accelerates the player to relativistic speed, slowing down time.
+Accelerates the player to relativistic speed, slowing down time.  
 possible modifications:
 * effect strength
 * less power consumption
 
 ## time field generator
-Slows all things inside.
+Slows all things inside.  
 possible modifications:
 * effect strength
 * area
