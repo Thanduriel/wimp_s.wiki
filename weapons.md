@@ -24,4 +24,4 @@ The examples listed here are subject to change.
 * focused fire: high cd, decreases with continued firing
 * aiming aid
 * additional projectile
-* fully automatic (turrent)
+* fully automatic (turret)
