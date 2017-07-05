@@ -14,10 +14,14 @@ The examples listed here are subject to change.
 ### projectile traits
 * accelerating
 * homing
-* increasing damage over time
+* increase damage with flight time
 * area of effect
+* cluster (splits into multiple)
+* corrosion: deals damage over time
 
 ### weapon traits
 * burst fire: low cd, accuracy decreases with continued firing
-* self targeting
-*
+* focused fire: high cd, decreases with continued firing
+* aiming aid
+* additional projectile
+* fully automatic (turrent)
