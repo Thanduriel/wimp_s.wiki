@@ -18,6 +18,8 @@ The examples listed here are subject to change.
 * area of effect
 * cluster (splits into multiple)
 * corrosion: deals damage over time
+* discharge: burns some energy on hit
+* ion: extra damage against shields
 
 ### weapon traits
 * burst fire: low cd, accuracy decreases with continued firing
@@ -25,3 +27,6 @@ The examples listed here are subject to change.
 * aiming aid
 * additional projectile
 * fully automatic (turret)
+* high troughput: double damage, double energy cost
+* can be fired even when not enough energy is available
+* has a chance to not use energy
