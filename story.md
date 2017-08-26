@@ -13,7 +13,7 @@ When reaching the target coordinates for the planned delivery the player is assa
 _[destroy attackers]_  
 With no end of reinforcements in sight the only chance is to escape into a nearby nebula.
 _[escape through the nebula]_  
-When reaching it the remaining followers are cleared.
+When reaching it the remaining followers are cleared.  
 _[finish of remaining ships]_  
 ## 3. Getting back in shape
 Since your employer sized all your assets in expectation of you perishing new equipment has to be acquired.
